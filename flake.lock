@@ -487,11 +487,11 @@
     "typst-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1788841120,
-        "narHash": "sha256-jomshjWf/0rPzxP/P99NB9jpMOkx/iv4unnime+DnDI=",
+        "lastModified": 1797949589,
+        "narHash": "sha256-eW8VG2VcVZ5jOtLur9GppaRF0Eh8I4ZXpsTNUc1wi0c=",
         "owner": "apcamargo",
         "repo": "typst-skills",
-        "rev": "433372acabe4764020632317fe1ca914ce27a945",
+        "rev": "ae32dccdf768958a9ade6e7737bc3d49162fe098",
         "type": "github"
       },
       "original": {
