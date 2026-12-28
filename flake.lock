@@ -5,11 +5,11 @@
         "layat": "layat"
       },
       "locked": {
-        "lastModified": 1797909060,
-        "narHash": "sha256-7ZhuwvABHS3dytoJ0hL01pUtAQTNPwPy47LHcwwzbdo=",
+        "lastModified": 1798134808,
+        "narHash": "sha256-CFIdSP3kUVzYk4EegEJFdTHD/sPeIGyjM8lHziJyMcU=",
         "owner": "airRnot1106",
         "repo": "agenput-skills-nix",
-        "rev": "5e209373541dbebd65c18e1d51792511a77ce216",
+        "rev": "603b27527a968e0d0d847af1e74edae87a9bd5e1",
         "type": "github"
       },
       "original": {
