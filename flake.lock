@@ -357,11 +357,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797814010,
-        "narHash": "sha256-GPvSNBJsiInFVxLYCUebKIRZAH3qyGoh57w3kL0mo2A=",
+        "lastModified": 1798100548,
+        "narHash": "sha256-7K5qbU2YDDI9P7tvpup0cCh2cWHQstydR/FPiHyDApA=",
         "owner": "airRnot1106",
         "repo": "nur-packages",
-        "rev": "feea1b04bc416cff84be37cbe9d315f9d0a0c76d",
+        "rev": "425ded2482471a639698c0d2bba86d818bac6f9f",
         "type": "github"
       },
       "original": {
