@@ -471,11 +471,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796681208,
-        "narHash": "sha256-2lb4JCGuC55ppXRxKRMIQTY4bYHyi3MQd1KSCmDwH+g=",
+        "lastModified": 1797955693,
+        "narHash": "sha256-S8jO8k8lZTfXP/DWQGoIFCeIPbqmdMt5RW2mVd00zsk=",
         "owner": "loqusion",
         "repo": "typix",
-        "rev": "d34d2aec2e014161295e999e67f36a9fe1c97e9e",
+        "rev": "cd06fb555b88285bde94e208374f9d67e0ec54b7",
         "type": "github"
       },
       "original": {
